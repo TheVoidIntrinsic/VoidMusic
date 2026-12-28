@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "voidmusic",
+	"version": "${version}",
+	"name": "Voidmusic",
+	"description": "Void added some custom music discs he likes",
+	"authors": [
+		"TheVoidIntrinsic"
+	],
+	"contact": {
+		"homepage": "don't have one",
+		"sources": "nah"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/voidmusic/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.thevoidintrinsic.voidmusic.Voidmusic"
+		],
+		"fabric-datagen": [
+			"net.thevoidintrinsic.voidmusic.VoidmusicDataGenerator"
+		]
+	},
+	"mixins": [
+		"voidmusic.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
