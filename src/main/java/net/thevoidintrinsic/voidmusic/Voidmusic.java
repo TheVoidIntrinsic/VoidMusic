@@ -3,7 +3,8 @@ package net.thevoidintrinsic.voidmusic;
 import net.fabricmc.api.ModInitializer;
 
 import net.minecraft.resources.Identifier;
-
+import net.thevoidintrinsic.voidmusic.item.ModItems;
+import net.thevoidintrinsic.voidmusic.sound.ModSounds;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -22,6 +23,11 @@ public class Voidmusic implements ModInitializer {
 		// Proceed with mild caution.
 
 		LOGGER.info("Hello Fabric world!");
+
+		ModItems.registerModItems();
+		ModSounds.registerSounds();
+
+
 	}
 
 	public static Identifier id(String path) {

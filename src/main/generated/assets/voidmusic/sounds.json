@@ -1,0 +1,11 @@
+{
+  "pathological_facade": {
+    "sounds": [
+      {
+        "name": "voidmusic:pathological_facade",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.voidmusic.pathological_facade"
+  }
+}
