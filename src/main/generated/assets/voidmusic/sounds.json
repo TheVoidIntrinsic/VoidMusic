@@ -1,4 +1,13 @@
 {
+  "birdbrain": {
+    "sounds": [
+      {
+        "name": "voidmusic:birdbrain",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.voidmusic.birdbrain"
+  },
   "pathological_facade": {
     "sounds": [
       {

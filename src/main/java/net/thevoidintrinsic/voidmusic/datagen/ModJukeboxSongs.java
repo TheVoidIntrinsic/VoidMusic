@@ -6,6 +6,7 @@ import net.minecraft.data.worldgen.BootstrapContext;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
+import net.minecraft.server.packs.resources.Resource;
 import net.minecraft.sounds.SoundEvent;
 import net.minecraft.util.Util;
 import net.minecraft.world.item.JukeboxSong;
@@ -15,10 +16,14 @@ import net.thevoidintrinsic.voidmusic.sound.ModSounds;
 public class ModJukeboxSongs {
     public static final ResourceKey<JukeboxSong> PATHOLOGICAL_FACADE_KEY = ResourceKey.create(Registries.JUKEBOX_SONG,
             Identifier.fromNamespaceAndPath(Voidmusic.MOD_ID, "pathological_facade"));
+    public static final ResourceKey<JukeboxSong> BIRDBRAIN_KEY = ResourceKey.create(Registries.JUKEBOX_SONG,
+            Identifier.fromNamespaceAndPath(Voidmusic.MOD_ID, "birdbrain"));
 
     public static void bootstrap(BootstrapContext<JukeboxSong> context) {
         register(context, PATHOLOGICAL_FACADE_KEY, ModSounds.PATHOLOGICAL_FACADE, 444, 1);
+        register(context, BIRDBRAIN_KEY, ModSounds.BIRDBRAIN, 414, 1);
     }
+
 
 
     private static void register(BootstrapContext<JukeboxSong> context, ResourceKey<JukeboxSong> key, Holder.Reference<SoundEvent> soundEvent, int lengthInSeconds, int comparatorOutput) {

@@ -1,7 +1,10 @@
 {
   "item.voidmusic.pathological_facade_music_disc": "Pathological Facade Music Disc",
   "jukebox_song.voidmusic.pathological_facade": "GHOST - Pathological Facade ft. Kasane Teto",
+  "subtitles.voidmusic.pathological_facade": "Pathological Facade Playing",
 
-  "subtitles.voidmusic.pathological_facade": "Pathological Facade Playing"
+  "item.voidmusic.birdbrain_music_disc": "Birdbrain Music Disc",
+  "jukebox_song.voidmusic.birdbrain": "JamieP - Birdbrain ft. Kasane Teto",
+  "subtitles.voidmusic.birdbrain": "Birdbrain Playing"
 
 }

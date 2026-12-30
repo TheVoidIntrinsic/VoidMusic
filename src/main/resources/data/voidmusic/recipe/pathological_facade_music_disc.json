@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "W": "minecraft:black_wool",
+    "R": "minecraft:red_dye",
+    "G": "minecraft:gunpowder",
+    "O": "minecraft:orange_dye",
+    "B": "minecraft:bone",
+    "Y": "minecraft:yellow_dye",
+    "L": "minecraft:blue_dye"
+  },
+  "pattern": [
+    "WRG",
+    "OBY",
+    "GLW"
+  ],
+  "result": {
+    "count": 1,
+    "id": "voidmusic:pathological_facade_music_disc"
+  }
+}

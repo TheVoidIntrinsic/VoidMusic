@@ -19,6 +19,8 @@ public class ModSoundsProvider extends FabricSoundsProvider {
     protected void configure(HolderLookup.Provider registryLookup, SoundExporter exporter) {
         exporter.add(ModSounds.PATHOLOGICAL_FACADE, SoundTypeBuilder.of(ModSounds.PATHOLOGICAL_FACADE.value())
                 .sound(SoundTypeBuilder.RegistrationBuilder.ofFile(Identifier.fromNamespaceAndPath(Voidmusic.MOD_ID, "pathological_facade")).stream(true)));
+        exporter.add(ModSounds.BIRDBRAIN, SoundTypeBuilder.of(ModSounds.BIRDBRAIN.value())
+                .sound(SoundTypeBuilder.RegistrationBuilder.ofFile(Identifier.fromNamespaceAndPath(Voidmusic.MOD_ID, "birdbrain")).stream(true)));
     }
 
     @Override
