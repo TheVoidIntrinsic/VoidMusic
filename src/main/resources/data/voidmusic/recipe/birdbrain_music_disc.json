@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "W": "minecraft:black_wool",
+    "R": "minecraft:red_dye",
+    "G": "minecraft:gunpowder",
+    "B": "minecraft:bone"
+  },
+  "pattern": [
+    "WRG",
+    " B ",
+    "GRW"
+  ],
+  "result": {
+    "count": 1,
+    "id": "voidmusic:birdbrain_music_disc"
+  }
+}

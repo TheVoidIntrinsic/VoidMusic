@@ -10,7 +10,7 @@ import net.thevoidintrinsic.voidmusic.Voidmusic;
 public class ModSounds {
 
     public static final Holder.Reference<SoundEvent> PATHOLOGICAL_FACADE = registerJukeboxSong( "pathological_facade");
-    //sound event PF = jukebox song pf
+    public static final Holder.Reference<SoundEvent> BIRDBRAIN = registerJukeboxSong("birdbrain");
 
 
     private static Holder.Reference<SoundEvent> registerJukeboxSong(String name) {

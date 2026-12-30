@@ -17,7 +17,8 @@ import java.util.function.Function;
 public class ModItems {
     public static final Item PATHOLOGICAL_FACADE_MUSIC_DISC = registerItem("pathological_facade_music_disc",
             properties -> new Item(properties.jukeboxPlayable(ModJukeboxSongs.PATHOLOGICAL_FACADE_KEY).stacksTo(1).rarity(Rarity.COMMON)));
-
+    public static final Item BIRDBRAIN_DISC = registerItem("birdbrain_music_disc",
+            properties -> new Item(properties.jukeboxPlayable(ModJukeboxSongs.BIRDBRAIN_KEY).stacksTo(1).rarity(Rarity.COMMON)));
 
 
     private static Item registerItem(String name, Function<Item.Properties, Item> function) {
@@ -31,6 +32,7 @@ public class ModItems {
 
         CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.INGREDIENTS).register(output -> {
             output.accept(PATHOLOGICAL_FACADE_MUSIC_DISC);
+            output.accept(BIRDBRAIN_DISC);
         });
     //adds it to the creative inventory
     }
