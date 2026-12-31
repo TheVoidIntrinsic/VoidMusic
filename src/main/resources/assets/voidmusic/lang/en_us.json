@@ -5,6 +5,18 @@
 
   "item.voidmusic.birdbrain_music_disc": "Birdbrain Music Disc",
   "jukebox_song.voidmusic.birdbrain": "JamieP - Birdbrain ft. Kasane Teto",
-  "subtitles.voidmusic.birdbrain": "Birdbrain Playing"
+  "subtitles.voidmusic.birdbrain": "Birdbrain Playing",
+
+  "item.voidmusic.anamanaguchi_music_disc": "Anamanaguchi Music Disc",
+  "jukebox_song.voidmusic.anamanaguchi": "Anamanaguchi - Miku ft. Hatsane Miku",
+  "subtitles.voidmusic.anamanaguchi": "Anamanaguchi Playing",
+
+  "item.voidmusic.revenge_music_disc": "Revenge Music Disc",
+  "jukebox_song.voidmusic.revenge": "CaptainSparklez - Revenge (Parody)",
+  "subtitles.voidmusic.revenge": "Revenge Playing",
+
+  "item.voidmusic.fnaf2_music_disc": "FNAF2 Music Disc",
+  "jukebox_song.voidmusic.fnaf2": "TheLivingTombstone - FNAF 2 Song",
+  "subtitles.voidmusic.fnaf2": "FNAF2 Playing"
 
 }

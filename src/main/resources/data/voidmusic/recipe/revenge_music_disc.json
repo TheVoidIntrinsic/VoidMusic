@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "W": "minecraft:black_wool",
+    "R": "minecraft:red_dye",
+    "G": "minecraft:gunpowder",
+    "B": "minecraft:bone",
+    "T": "minecraft:tnt"
+  },
+  "pattern": [
+    "WRG",
+    "TBT",
+    "GRW"
+  ],
+  "result": {
+    "count": 1,
+    "id": "voidmusic:revenge_music_disc"
+  }
+}

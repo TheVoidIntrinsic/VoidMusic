@@ -1,4 +1,13 @@
 {
+  "anamanaguchi": {
+    "sounds": [
+      {
+        "name": "voidmusic:anamanaguchi",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.voidmusic.anamanaguchi"
+  },
   "birdbrain": {
     "sounds": [
       {
@@ -8,6 +17,15 @@
     ],
     "subtitle": "subtitles.voidmusic.birdbrain"
   },
+  "fnaf2": {
+    "sounds": [
+      {
+        "name": "voidmusic:fnaf2",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.voidmusic.fnaf2"
+  },
   "pathological_facade": {
     "sounds": [
       {
@@ -16,5 +34,14 @@
       }
     ],
     "subtitle": "subtitles.voidmusic.pathological_facade"
+  },
+  "revenge": {
+    "sounds": [
+      {
+        "name": "voidmusic:revenge",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.voidmusic.revenge"
   }
 }

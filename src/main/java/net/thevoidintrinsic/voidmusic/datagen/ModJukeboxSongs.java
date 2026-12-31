@@ -18,10 +18,20 @@ public class ModJukeboxSongs {
             Identifier.fromNamespaceAndPath(Voidmusic.MOD_ID, "pathological_facade"));
     public static final ResourceKey<JukeboxSong> BIRDBRAIN_KEY = ResourceKey.create(Registries.JUKEBOX_SONG,
             Identifier.fromNamespaceAndPath(Voidmusic.MOD_ID, "birdbrain"));
+    public static final ResourceKey<JukeboxSong> ANAMANAGUCHI_KEY = ResourceKey.create(Registries.JUKEBOX_SONG,
+            Identifier.fromNamespaceAndPath(Voidmusic.MOD_ID, "anamanaguchi"));
+    public static final ResourceKey<JukeboxSong> REVENGE_KEY = ResourceKey.create(Registries.JUKEBOX_SONG,
+            Identifier.fromNamespaceAndPath(Voidmusic.MOD_ID, "revenge"));
+    public static final ResourceKey<JukeboxSong> FNAF2_KEY = ResourceKey.create(Registries.JUKEBOX_SONG,
+            Identifier.fromNamespaceAndPath(Voidmusic.MOD_ID, "fnaf2"));
+
 
     public static void bootstrap(BootstrapContext<JukeboxSong> context) {
         register(context, PATHOLOGICAL_FACADE_KEY, ModSounds.PATHOLOGICAL_FACADE, 444, 1);
         register(context, BIRDBRAIN_KEY, ModSounds.BIRDBRAIN, 414, 1);
+        register(context, ANAMANAGUCHI_KEY, ModSounds.ANAMANAGUCHI, 339, 1);
+        register(context, REVENGE_KEY, ModSounds.REVENGE, 425, 1);
+        register(context, FNAF2_KEY, ModSounds.FNAF2, 301, 1);
     }
 
 

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "voidmusic:item/pathological_facade_music_disc"
+  }
+}

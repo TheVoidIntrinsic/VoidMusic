@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "W": "minecraft:black_wool",
+    "G": "minecraft:gunpowder",
+    "B": "minecraft:bone",
+    "F": "minecraft:brown_dye",
+    "P": "minecraft:purple_dye",
+    "Y": "minecraft:yellow_dye"
+  },
+  "pattern": [
+    "WFG",
+    "PBY",
+    "G W"
+  ],
+  "result": {
+    "count": 1,
+    "id": "voidmusic:fnaf2_music_disc"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "W": "minecraft:black_wool",
+    "C": "minecraft:cyan_dye",
+    "G": "minecraft:gunpowder",
+    "B": "minecraft:bone"
+  },
+  "pattern": [
+    "WCG",
+    " B ",
+    "GCW"
+  ],
+  "result": {
+    "count": 1,
+    "id": "voidmusic:anamanaguchi_music_disc"
+  }
+}
