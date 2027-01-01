@@ -28,6 +28,12 @@ public class ModSoundsProvider extends FabricSoundsProvider {
                 .sound(SoundTypeBuilder.RegistrationBuilder.ofFile(Identifier.fromNamespaceAndPath(Voidmusic.MOD_ID, "revenge")).stream(true)));
         exporter.add(ModSounds.FNAF2, SoundTypeBuilder.of(ModSounds.FNAF2.value())
                 .sound(SoundTypeBuilder.RegistrationBuilder.ofFile(Identifier.fromNamespaceAndPath(Voidmusic.MOD_ID, "fnaf2")).stream(true)));
+        exporter.add(ModSounds.GORON_RACE, SoundTypeBuilder.of(ModSounds.GORON_RACE.value())
+                .sound(SoundTypeBuilder.RegistrationBuilder.ofFile(Identifier.fromNamespaceAndPath(Voidmusic.MOD_ID, "goron_race")).stream(true)));
+        exporter.add(ModSounds.COURTYARD_CHILL, SoundTypeBuilder.of(ModSounds.COURTYARD_CHILL.value())
+                .sound(SoundTypeBuilder.RegistrationBuilder.ofFile(Identifier.fromNamespaceAndPath(Voidmusic.MOD_ID, "courtyard_chill")).stream(true)));
+
+
     }
 
     @Override

@@ -17,6 +17,15 @@
     ],
     "subtitle": "subtitles.voidmusic.birdbrain"
   },
+  "courtyard_chill": {
+    "sounds": [
+      {
+        "name": "voidmusic:courtyard_chill",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.voidmusic.courtyard_chill"
+  },
   "fnaf2": {
     "sounds": [
       {
@@ -25,6 +34,15 @@
       }
     ],
     "subtitle": "subtitles.voidmusic.fnaf2"
+  },
+  "goron_race": {
+    "sounds": [
+      {
+        "name": "voidmusic:goron_race",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.voidmusic.goron_race"
   },
   "pathological_facade": {
     "sounds": [

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "voidmusic:item/courtyard_chill_music_disc"
+  }
+}

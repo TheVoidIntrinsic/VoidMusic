@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/bow",
+  "textures": {
+    "layer0": "voidmusic:item/freddy_fazbow_pulling_0"
+  }
+}

@@ -14,6 +14,8 @@ public class ModSounds {
     public static final Holder.Reference<SoundEvent> ANAMANAGUCHI = registerJukeboxSong("anamanaguchi");
     public static final Holder.Reference<SoundEvent> REVENGE = registerJukeboxSong("revenge");
     public static final Holder.Reference<SoundEvent> FNAF2 = registerJukeboxSong("fnaf2");
+    public static final Holder.Reference<SoundEvent> GORON_RACE = registerJukeboxSong("goron_race");
+    public static final Holder.Reference<SoundEvent> COURTYARD_CHILL = registerJukeboxSong("courtyard_chill");
 
 
     private static Holder.Reference<SoundEvent> registerJukeboxSong(String name) {

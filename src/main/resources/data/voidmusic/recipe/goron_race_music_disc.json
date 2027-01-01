@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "W": "minecraft:black_wool",
+    "G": "minecraft:gunpowder",
+    "B": "minecraft:bone",
+    "R": "minecraft:granite"
+  },
+  "pattern": [
+    "WRG",
+    "RBR",
+    "GRW"
+  ],
+  "result": {
+    "count": 1,
+    "id": "voidmusic:goron_race_music_disc"
+  }
+}

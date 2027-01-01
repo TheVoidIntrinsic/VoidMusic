@@ -24,6 +24,12 @@ public class ModJukeboxSongs {
             Identifier.fromNamespaceAndPath(Voidmusic.MOD_ID, "revenge"));
     public static final ResourceKey<JukeboxSong> FNAF2_KEY = ResourceKey.create(Registries.JUKEBOX_SONG,
             Identifier.fromNamespaceAndPath(Voidmusic.MOD_ID, "fnaf2"));
+    public static final ResourceKey<JukeboxSong> GORON_RACE_KEY = ResourceKey.create(Registries.JUKEBOX_SONG,
+            Identifier.fromNamespaceAndPath(Voidmusic.MOD_ID, "goron_race"));
+    public static final ResourceKey<JukeboxSong> COURTYARD_CHILL_KEY = ResourceKey.create(Registries.JUKEBOX_SONG,
+            Identifier.fromNamespaceAndPath(Voidmusic.MOD_ID, "courtyard_chill"));
+
+
 
 
     public static void bootstrap(BootstrapContext<JukeboxSong> context) {
@@ -32,6 +38,8 @@ public class ModJukeboxSongs {
         register(context, ANAMANAGUCHI_KEY, ModSounds.ANAMANAGUCHI, 339, 1);
         register(context, REVENGE_KEY, ModSounds.REVENGE, 425, 1);
         register(context, FNAF2_KEY, ModSounds.FNAF2, 301, 1);
+        register(context, GORON_RACE_KEY, ModSounds.GORON_RACE, 127, 1);
+        register(context, COURTYARD_CHILL_KEY, ModSounds.COURTYARD_CHILL, 217, 1);
     }
 
 

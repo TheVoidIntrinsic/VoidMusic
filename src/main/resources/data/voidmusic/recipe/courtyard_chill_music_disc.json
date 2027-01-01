@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "W": "minecraft:black_wool",
+    "G": "minecraft:gunpowder",
+    "B": "minecraft:bone",
+    "S": "minecraft:slime_ball"
+  },
+  "pattern": [
+    "WSG",
+    "SBS",
+    "GSW"
+  ],
+  "result": {
+    "count": 1,
+    "id": "voidmusic:courtyard_chill_music_disc"
+  }
+}

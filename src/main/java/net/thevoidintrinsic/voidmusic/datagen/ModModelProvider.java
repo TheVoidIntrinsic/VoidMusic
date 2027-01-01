@@ -24,5 +24,11 @@ public class ModModelProvider extends FabricModelProvider {
         itemModelGenerators.generateFlatItem(ModItems.ANAMANAGUCHI_MUSIC_DISC, ModelTemplates.FLAT_ITEM);
         itemModelGenerators.generateFlatItem(ModItems.REVENGE_MUSIC_DISC, ModelTemplates.FLAT_ITEM);
         itemModelGenerators.generateFlatItem(ModItems.FNAF2_MUSIC_DISC, ModelTemplates.FLAT_ITEM);
+        itemModelGenerators.generateFlatItem(ModItems.GORON_RACE_MUSIC_DISC, ModelTemplates.FLAT_ITEM);
+        itemModelGenerators.generateFlatItem(ModItems.COURTYARD_CHILL_MUSIC_DISC, ModelTemplates.FLAT_ITEM);
+
+        itemModelGenerators.createFlatItemModel(ModItems.FREDDY_FAZBOW, ModelTemplates.BOW);
+        itemModelGenerators.generateBow(ModItems.FREDDY_FAZBOW);
+
     }
 }

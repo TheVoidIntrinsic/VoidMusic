@@ -17,6 +17,16 @@
 
   "item.voidmusic.fnaf2_music_disc": "FNAF2 Music Disc",
   "jukebox_song.voidmusic.fnaf2": "TheLivingTombstone - FNAF 2 Song",
-  "subtitles.voidmusic.fnaf2": "FNAF2 Playing"
+  "subtitles.voidmusic.fnaf2": "FNAF2 Playing",
+
+  "item.voidmusic.goron_race_music_disc": "Goron Race Music Disc",
+  "jukebox_song.voidmusic.goron_race": "The Legend of Zelda - Goron Race",
+  "subtitles.voidmusic.goron_race": "Goron Race Playing",
+
+  "item.voidmusic.courtyard_chill_music_disc": "Courtyard Chill Music Disc",
+  "jukebox_song.voidmusic.courtyard_chill": "Slime Rancher 2 - Courtyard Chill",
+  "subtitles.voidmusic.courtyard_chill": "Courtyard Chill Playing",
+
+  "item.voidmusic.freddy_fazbow": "Freddy Fazbow"
 
 }
